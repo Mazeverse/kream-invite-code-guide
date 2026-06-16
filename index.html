@@ -19,17 +19,13 @@
     :root {
       --bg: #08090c;
       --card: #12151b;
-      --card2: #171b22;
       --line: #2a303a;
       --text: #f3f5f8;
       --muted: #a9b1bd;
-      --accent: #ffffff;
       --soft: rgba(255,255,255,.06);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -42,9 +38,7 @@
       line-height: 1.7;
     }
 
-    a {
-      color: inherit;
-    }
+    a { color: inherit; }
 
     .wrap {
       width: min(920px, calc(100% - 32px));
@@ -72,18 +66,24 @@
     }
 
     .lead {
-      max-width: 700px;
+      max-width: 720px;
       margin: 0 auto 30px;
       color: var(--muted);
       font-size: 18px;
     }
 
-    .hero-card {
+    .hero-card, .section {
       background: rgba(18,21,27,.92);
       border: 1px solid var(--line);
       border-radius: 30px;
       padding: 34px;
       box-shadow: 0 30px 90px rgba(0,0,0,.42);
+    }
+
+    .section {
+      margin-top: 28px;
+      text-align: left;
+      box-shadow: none;
     }
 
     .label {
@@ -103,7 +103,7 @@
     }
 
     .link-box {
-      max-width: 560px;
+      max-width: 620px;
       margin: 16px auto 24px;
       padding: 14px 18px;
       border-radius: 16px;
@@ -141,21 +141,6 @@
       color: var(--text);
     }
 
-    .note {
-      color: var(--muted);
-      font-size: 14px;
-      margin: 0;
-    }
-
-    .section {
-      margin-top: 28px;
-      background: rgba(18,21,27,.86);
-      border: 1px solid var(--line);
-      border-radius: 26px;
-      padding: 30px;
-      text-align: left;
-    }
-
     h2 {
       font-size: 26px;
       line-height: 1.25;
@@ -167,9 +152,7 @@
       margin: 24px 0 8px;
     }
 
-    p {
-      margin: 0;
-    }
+    p { margin: 0; }
 
     .muted {
       color: var(--muted);
@@ -189,10 +172,6 @@
       border-radius: 16px;
       background: rgba(255,255,255,.04);
       color: var(--muted);
-    }
-
-    .faq-item {
-      padding-top: 6px;
     }
 
     .disclaimer {
@@ -218,8 +197,7 @@
         padding: 30px 0;
       }
 
-      .hero-card,
-      .section {
+      .hero-card, .section {
         padding: 24px 18px;
         border-radius: 22px;
       }
@@ -248,12 +226,10 @@
         <a class="btn" href="https://kream.co.kr/event/invitation/3MFV78K8" target="_blank" rel="nofollow sponsored noopener noreferrer">
           초대 링크 열기
         </a>
-        <a class="btn secondary" href="#faq">
-          FAQ 보기
-        </a>
+        <a class="btn secondary" href="#faq">FAQ 보기</a>
       </div>
 
-      <p class="note">
+      <p class="muted">
         이 페이지는 KREAM 공식 페이지가 아닌 개인이 정리한 비공식 안내 페이지입니다.
       </p>
     </section>
@@ -273,50 +249,59 @@
       </ul>
     </section>
 
+    <section class="section">
+      <h2>크림을 처음 이용할 때 알아둘 점</h2>
+      <p class="muted">
+        KREAM은 상품 구매, 판매, 입찰, 검수, 배송 과정이 함께 연결되는 서비스입니다.
+        처음 이용하는 경우에는 추천코드보다 구매 방식과 검수 절차를 먼저 이해하는 것이 좋습니다.
+        이 페이지는 초대 링크와 함께 기본적인 가입 전 확인사항을 정리하기 위해 만들었습니다.
+      </p>
+    </section>
+
     <section id="faq" class="section">
       <h2>FAQ</h2>
 
-      <div class="faq-item">
-        <h3>크림 추천코드는 무엇인가요?</h3>
-        <p class="muted">
-          이 페이지에서 공유하는 KREAM 추천코드는 <strong>3MFV78K8</strong>입니다.
-        </p>
-      </div>
+      <h3>크림 추천코드는 무엇인가요?</h3>
+      <p class="muted">
+        이 페이지에서 공유하는 KREAM 추천코드는 <strong>3MFV78K8</strong>입니다.
+      </p>
 
-      <div class="faq-item">
-        <h3>크림 초대 링크는 무엇인가요?</h3>
-        <p class="muted">
-          초대 링크는 <strong>https://kream.co.kr/event/invitation/3MFV78K8</strong>입니다.
-        </p>
-      </div>
+      <h3>크림 초대 링크는 무엇인가요?</h3>
+      <p class="muted">
+        초대 링크는 <strong>https://kream.co.kr/event/invitation/3MFV78K8</strong>입니다.
+      </p>
 
-      <div class="faq-item">
-        <h3>추천코드 없이도 가입할 수 있나요?</h3>
-        <p class="muted">
-          가입 자체는 추천코드 없이도 가능할 수 있습니다. 다만 추천코드는 이벤트 참여나 혜택 조건과 연결될 수 있습니다.
-        </p>
-      </div>
+      <h3>추천코드 없이도 가입할 수 있나요?</h3>
+      <p class="muted">
+        가입 자체는 추천코드 없이도 가능할 수 있습니다. 다만 추천코드는 이벤트 참여나 혜택 조건과 연결될 수 있습니다.
+      </p>
 
-      <div class="faq-item">
-        <h3>기존 회원도 추천코드를 사용할 수 있나요?</h3>
-        <p class="muted">
-          기존 회원 적용 여부는 이벤트 조건에 따라 달라질 수 있습니다. 보통은 신규 가입 또는 첫 이용 단계에 제한되는 경우가 많습니다.
-        </p>
-      </div>
+      <h3>기존 회원도 추천코드를 사용할 수 있나요?</h3>
+      <p class="muted">
+        기존 회원 적용 여부는 이벤트 조건에 따라 달라질 수 있습니다. 보통은 신규 가입 또는 첫 이용 단계에 제한되는 경우가 많습니다.
+      </p>
 
-      <div class="faq-item">
-        <h3>추천코드 혜택은 항상 같은가요?</h3>
-        <p class="muted">
-          아닙니다. 추천 이벤트 혜택은 기간, 계정 상태, 정책 변경에 따라 달라질 수 있습니다.
-        </p>
-      </div>
+      <h3>추천코드 혜택은 항상 같은가요?</h3>
+      <p class="muted">
+        아닙니다. 추천 이벤트 혜택은 기간, 계정 상태, 정책 변경에 따라 달라질 수 있습니다.
+      </p>
 
-      <div class="faq-item">
-        <h3>이 페이지는 공식 KREAM 사이트인가요?</h3>
-        <p class="muted">
-          아닙니다. 이 페이지는 추천코드와 초대 링크를 정리한 비공식 정보 페이지입니다.
-        </p>
-      </div>
+      <h3>크림 구매 입찰이란 무엇인가요?</h3>
+      <p class="muted">
+        구매자가 원하는 가격을 제시하고 조건이 맞을 때 거래가 체결되는 방식입니다.
+        실제 진행 방식은 KREAM 앱의 안내와 상품 상태에 따라 달라질 수 있습니다.
+      </p>
+
+      <h3>크림 검수는 어떻게 진행되나요?</h3>
+      <p class="muted">
+        KREAM 거래에서는 상품이 검수 과정을 거칠 수 있습니다.
+        검수 기준과 진행 방식은 상품 종류와 KREAM 정책에 따라 달라질 수 있습니다.
+      </p>
+
+      <h3>이 페이지는 공식 KREAM 사이트인가요?</h3>
+      <p class="muted">
+        아닙니다. 이 페이지는 추천코드와 초대 링크를 정리한 비공식 정보 페이지입니다.
+      </p>
 
       <div class="disclaimer">
         안내: 이 페이지는 가입을 강요하거나 특정 혜택을 보장하지 않습니다. 최신 이벤트 조건은 KREAM 공식 안내를 기준으로 확인해주세요.
